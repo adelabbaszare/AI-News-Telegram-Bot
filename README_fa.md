@@ -5,7 +5,7 @@
 ![تعداد زبان‌ها](https://img.shields.io/github/languages/count/adelabbaszare/AI-News-Telegram-Bot)
 [![تلگرام](https://img.shields.io/badge/Telegram-Bot-blue?logo=telegram)](https://t.me/learnwithadel)
 
-[🇬🇧 English](README.md) | 🇮🇷 فارسی
+[English](README.md) | فارسی
 
 رباتی تلگرامی نوشته‌شده با Python که اخبار را دریافت کرده و آن‌ها را در یک کانال یا چت منتشر می‌کند.  
 این مخزن شامل نسخه اولیه `news_bot.py` است و برای پیکربندی و اجرا آماده شده است.
