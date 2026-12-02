@@ -9,7 +9,7 @@
 [![Ruff](https://img.shields.io/badge/Ruff-Linting-D7FF64?logo=ruff&logoColor=black)](https://docs.astral.sh/ruff/)
 [![Black](https://img.shields.io/badge/Black-Formatter-000000?logo=python&logoColor=white)](https://black.readthedocs.io/)
 
-[🇮🇷 فارسی](README_fa.md) | 🇬🇧 English
+[فارسی](README_fa.md) | English
 
 A Telegram bot written in Python that fetches news and posts them in a channel or chat.  
 This repository contains the initial version of `news_bot.py` and is ready for you to configure and run.
